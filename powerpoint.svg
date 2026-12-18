@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="pp-badge" x1="10" y1="32" x2="74" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D24726"/>
+      <stop offset="1" stop-color="#A33319"/>
+    </linearGradient>
+    <filter id="pp-shadow" x="-15%" y="-15%" width="145%" height="145%">
+      <feDropShadow dx="3" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  <circle cx="74" cy="64" r="46" fill="#D35230"/>
+  <path fill="#FF8F6B" d="M74 18A46 46 0 0 0 28 64h46V18Z"/>
+  <path fill="#ED6C47" d="M74 18v46h46A46 46 0 0 0 74 18Z"/>
+  <rect x="10" y="32" width="64" height="64" rx="7" fill="url(#pp-badge)" filter="url(#pp-shadow)"/>
+  <path fill="#FFFFFF" d="M30.5 47.5h13.1c7.1 0 11.7 4 11.7 10.6 0 6.8-4.7 11-12 11h-5.8v11.4h-7v-33Zm7 5.7v10.2h5.2c3.5 0 5.5-1.8 5.5-5.1 0-3.3-2-5.1-5.5-5.1h-5.2Z"/>
+</svg>
